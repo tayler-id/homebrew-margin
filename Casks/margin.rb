@@ -1,11 +1,11 @@
 cask "margin" do
-  version "0.1.9"
-  sha256 "8809f0de8bb851720f8e45171f97b7691645a6f22eda959d854d67234ae3a233"
+  version "0.1.11"
+  sha256 "9b0ca1e36478007a7211a0f5b9be0f7fd6d71ebfba1cb1031de48e908e3aa3f7"
 
   url "https://github.com/tayler-id/margin-releases/releases/download/v#{version}/Margin-#{version}.zip"
   name "Margin"
-  desc "Menu bar Markdown notebook"
-  homepage "https://github.com/tayler-id/margin-releases"
+  desc "Markdown notebook with local files and a menu bar shortcut"
+  homepage "https://tayler-id.github.io/margin-releases/"
 
   auto_updates true
   depends_on macos: :tahoe

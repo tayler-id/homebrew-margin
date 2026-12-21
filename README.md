@@ -1,17 +1,31 @@
 # Homebrew tap for Margin
 
-Margin is a menu bar Markdown notebook for macOS 26 or later.
+Margin is a Markdown notebook for **macOS 26 Tahoe or later**. Press **Control-Option-N** in any app to find or write a note. Margin saves your notes in a folder you choose, so you can use the same files in another editor.
+
+[Guide](https://tayler-id.github.io/margin-releases/) · [Features](https://github.com/tayler-id/margin-app#features) · [Source code](https://github.com/tayler-id/margin-app) · [Latest download](https://github.com/tayler-id/margin-releases/releases/latest) · [Release notes](https://tayler-id.github.io/margin-releases/#/whats-new)
+
+## Install and open Margin
 
 ```sh
-brew tap tayler-id/margin
-brew trust tayler-id/margin
-brew install --cask margin
+brew install --cask tayler-id/margin/margin
+open -a Margin
 ```
 
-Homebrew loads a cask from another person's tap only once you trust that tap.
+Homebrew installs the signed, notarized app and adds the `margin` command to your path. You can also [download the zip](https://github.com/tayler-id/margin-releases/releases/latest), unzip it and drag Margin to Applications.
 
-The app is signed with Developer ID and notarized by Apple, so it opens on its first launch. To update later, run `brew upgrade --cask margin`.
+Choose **Use ~/Documents/Margin** or **Choose Folder…**, type `Groceries` and press **Command-Return**. Type `- [ ] Buy coffee` and press **Command-2** to see your first task in the preview. [Follow the walkthrough](https://tayler-id.github.io/margin-releases/#/install).
 
-`brew uninstall --cask margin` removes the app. Add `--zap` to remove its settings and its Application Support folder too.
+## Update
 
-Documentation: <https://tayler-id.github.io/margin-releases/>
+Choose **Check for Updates…** in Margin's menu, or quit Margin and run both commands.
+
+```sh
+brew update
+brew upgrade --cask --greedy tayler-id/margin/margin
+```
+
+## Uninstall
+
+Run `brew uninstall --cask margin`. Your notes stay in their folder. The optional `--zap` flag also removes local snapshots and backups.
+
+[Installation help](https://tayler-id.github.io/margin-releases/#/troubleshooting) · [Report a bug](https://github.com/tayler-id/margin-app/issues/new/choose) · [Report a vulnerability](https://github.com/tayler-id/margin-app/security/advisories/new)
