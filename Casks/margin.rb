@@ -1,6 +1,6 @@
 cask "margin" do
-  version "0.1.11"
-  sha256 "9b0ca1e36478007a7211a0f5b9be0f7fd6d71ebfba1cb1031de48e908e3aa3f7"
+  version "0.1.12"
+  sha256 "8bf691bc9db955a9ee4621cb2adf100b6ed1f85a0c5830ced8108169d20b5ba2"
 
   url "https://github.com/tayler-id/margin-releases/releases/download/v#{version}/Margin-#{version}.zip"
   name "Margin"
